@@ -1,0 +1,24 @@
+{
+ "places_scored": 6,
+ "places_reported": 6,
+ "living_twin_mean_rank": 86.25,
+ "living_twin_95": [
+  68.75,
+  95.34
+ ],
+ "baseline_mean_rank": 64.4,
+ "baseline_95": [
+  51.04,
+  80.2
+ ],
+ "difference": 21.85,
+ "difference_95": [
+  2.11,
+  40.58
+ ],
+ "by_kind": {
+  "primary": 5,
+  "secondary": 1
+ },
+ "verdict": "too few places to decide (fewer than 30)"
+}

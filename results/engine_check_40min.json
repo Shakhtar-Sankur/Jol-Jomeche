@@ -1,0 +1,12 @@
+{
+ "storm": "25 mm/h for 20 min, then 20 min dry, drains 6 mm/h",
+ "cells": 1640225,
+ "depth_now_max_diff_m": 1.7491563752969341e-13,
+ "deepest_max_diff_m": 3.086872771285165e-12,
+ "deepest_cells_within_1e9m": 1.0,
+ "volume_rel_diff": 7.878888423836228e-16,
+ "gpu_engine_unaccounted": -4.742354645060076e-16,
+ "seconds_original_numba": 16.8,
+ "seconds_new_engine": 48.0,
+ "new_engine_device": "cpu"
+}

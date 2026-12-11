@@ -1,0 +1,23 @@
+{
+ "selftests": {
+  "lake_at_rest_m": 1.5987211554602254e-14,
+  "largest_flow": 3.7663388496791267e-14,
+  "closed_basin_unaccounted": 0.0,
+  "river_gate_unaccounted": -1.667406953250368e-14,
+  "open_edges_unaccounted": -2.084258691562961e-15
+ }
+}
+{
+ "storm": "25 mm/h for 120.0 min, then 120.0 min dry, drains 6 mm/h",
+ "cells": 1640225,
+ "depth_now_max_diff_m": 6.017408793468348e-14,
+ "depth_now_cells_within_1mm": 1.0,
+ "deepest_max_diff_m": 3.086872771285165e-12,
+ "deepest_cells_within_1mm": 1.0,
+ "deepest_cells_within_1e9m": 1.0,
+ "volume_rel_diff": 1.94290305236222e-16,
+ "gpu_engine_unaccounted": 6.323139526746776e-16,
+ "seconds_original_numba": 161.7,
+ "seconds_new_engine": 642.4,
+ "new_engine_device": "cpu"
+}
